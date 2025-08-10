@@ -1,0 +1,22 @@
+{
+  "classification": {
+    "balanced_accuracy": 0.36747408579156887,
+    "num_examples": 2387
+  },
+  "counting": {
+    "mean_absolute_error": 284.44,
+    "num_examples": 100
+  },
+  "detection": {
+    "detection_f1": 0.1290322580645161,
+    "num_examples": 175
+  },
+  "multi-label classification": {
+    "f1_score": 0.2944570729148453,
+    "num_examples": 970
+  },
+  "report_generation": {
+    "green_score": 0.7600820173827885,
+    "num_examples": 1945
+  }
+}
